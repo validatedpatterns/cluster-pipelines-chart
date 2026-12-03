@@ -1,0 +1,17 @@
+suite: Test rag-llm-gitops pipelines
+templates:
+  - templates/pipelines/standard-pipelines.yaml
+release:
+  name: release-test
+tests:
+  - it: should output correct amount of pipelines
+    documentSelector:
+      path: metadata.labels["pattern.name"]
+      value: rag-llm-gitops
+      matchMany: true
+    isKind:
+      of: Pipeline
+    asserts:
+      - hasDocuments:
+          count: 2 # 2 * 1 * 1 (platform * versions * flavors)
+          filterAware: true
