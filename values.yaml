@@ -246,6 +246,8 @@ qeCIPipelines:
     # TODO these are running on a weekly sched. instead of bi-weekly/monthly for the transitioning phase
 
     ## MCG
+    - pipeline: mcg-aws-5-0-multi
+      cron: "0 5 * * 4" # Thu 5:00 UTC
     - pipeline: mcg-aws-4-22-multi
       cron: "0 6 * * 4" # Thu 6:00 UTC
     - pipeline: mcg-aws-4-21-multi
@@ -261,6 +263,8 @@ qeCIPipelines:
     - pipeline: mcg-aws-4-21-single
       cron: "0 8 * * 4" # Thu 8:00 UTC
     - pipeline: mcg-aws-4-22-single
+      cron: "0 9 * * 4" # Thu 9:00 UTC
+    - pipeline: mcg-aws-5-0-single
       cron: "0 9 * * 4" # Thu 9:00 UTC
 
     ## MCG - HCP
