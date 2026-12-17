@@ -274,6 +274,7 @@ spec:
           azure:
             baseDomainResourceGroupName: ${AZ_RG}
             region: ${CLOUD_REGION}
+            allowSharedKeyAccess: true
         EOF
             ;;
         esac
